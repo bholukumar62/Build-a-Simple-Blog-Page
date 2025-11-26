@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Blog Page</title>
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f4f6f8;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background-color: #4A90E2;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+
+    .container {
+      width: 85%;
+      max-width: 900px;
+      margin: 30px auto;
+    }
+
+    .post {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      margin-bottom: 25px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .post:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .post-title {
+      color: #4A90E2;
+      font-size: 1.5em;
+      margin-bottom: 10px;
+    }
+
+    .post-info {
+      font-size: 0.9em;
+      color: #777;
+      margin-bottom: 15px;
+    }
+
+    .post-description {
+      font-size: 1em;
+      line-height: 1.6;
+    }
+
+    footer {
+      background-color: #4A90E2;
+      color: white;
+      text-align: center;
+      padding: 10px 0;
+      margin-top: 30px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Simple Blog</h1>
+    <p>Sharing ideas, tips, and stories</p>
+  </header>
+
+  <div class="container">
+    <div class="post">
+      <h2 class="post-title">The Power of Learning New Skills</h2>
+      <div class="post-info">By <strong>Alex Johnson</strong> | July 12, 2025</div>
+      <p class="post-description">
+        Learning something new every day helps you grow personally and professionally.
+        In this post, we explore how consistent learning can open new doors and improve your confidence.
+      </p>
+    </div>
+
+    <div class="post">
+      <h2 class="post-title">5 Easy Ways to Stay Productive</h2>
+      <div class="post-info">By <strong>Maria Lee</strong> | August 8, 2025</div>
+      <p class="post-description">
+        Struggling with time management? These 5 easy tips will help you stay focused,
+        reduce stress, and get more done — even on your busiest days!
+      </p>
+    </div>
+
+    <div class="post">
+      <h2 class="post-title">Why Taking Breaks Improves Creativity</h2>
+      <div class="post-info">By <strong>David Smith</strong> | September 15, 2025</div>
+      <p class="post-description">
+        Creativity isn't just about working hard — it’s also about knowing when to rest.
+        Discover how taking short breaks can refresh your mind and spark new ideas.
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 My Simple Blog | Designed for Practice
+  </footer>
+
+</body>
+</html>
